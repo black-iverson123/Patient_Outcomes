@@ -28,6 +28,7 @@ This project focuses on predicting whether a patient will experience a clinical 
 - Pandas / NumPy
 - Matplotlib / Seaborn
 - MLflow (experiment tracking)
+- Click(command line control)
 
 ---
 
@@ -102,6 +103,9 @@ Instead of using the default 0.5 threshold:
 - Introduces MLOps practices
 
 ---
+
+## Updates
+ - The project now implements a modular pipeline for data preprocessing, feature selection and model training with logistic and forest classifiers
 
 ## 👤 Author
 

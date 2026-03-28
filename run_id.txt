@@ -1,0 +1,4 @@
+{
+    "LogisticRegression": "6e852ab602b04a2d9c84d3c5d54e949b",
+    "RandomForest": "0d760a11ff5b4971b6c28f9e4cd34bd2"
+}
